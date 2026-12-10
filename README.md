@@ -95,8 +95,3 @@ Note: The dataset is not included in this repository because of its large file s
 ## Project Outcome
 
 The project demonstrates how DBSCAN can be applied to real-world geographical data to discover density-based clusters and identify noise points.
-
-
-BCA | Artificial Intelligence and Robotics
-
-GitHub: [@vibhasree792007-pixel](https://github.com/vibhasree792007-pixel)
